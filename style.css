@@ -119,6 +119,13 @@ footer.social-footer {
   text-shadow: 0 0 5px #00f0ff33;
 }
 
+/* Visitor count under the credit (shown by visits.js once a count loads) */
+.visit-count:not([hidden]) {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85em;
+}
+
 .header-row {
   display: flex;
   justify-content: space-between;
