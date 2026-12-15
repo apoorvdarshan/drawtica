@@ -82,6 +82,7 @@ footer.social-footer {
   padding: 30px 20px 15px;
   background: #111;
   width: 100%;
+  box-sizing: border-box;
   margin-top: 40px;
   border-top: 1px solid #333;
   box-shadow: 0 -2px 20px #00f0ff88;
@@ -234,13 +235,23 @@ footer.social-footer {
     margin: 0 auto 1rem auto !important;
   }
 
+  /* Fill the phone's width at the camera's 4:3 shape */
   #video,
   #canvas,
   #preview,
-  .video-wrapper,
+  .video-wrapper {
+    width: min(100vw - 48px, 420px) !important;
+    height: calc(min(100vw - 48px, 420px) * 0.75) !important;
+  }
+
+  /* Hug the bordered preview canvas so both panels line up */
   .output-preview {
-    width: 260px !important;
-    height: 200px !important;
+    width: fit-content !important;
+    height: auto !important;
+  }
+
+  #preview {
+    display: block;
   }
 
   #saveBtn {
@@ -289,7 +300,7 @@ footer.social-footer {
   }
 
   .credit {
-    font-size: 0.8rem;
+    font-size: 0.8rem !important;
     margin-top: 6px;
   }
 
