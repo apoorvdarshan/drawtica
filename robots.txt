@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drawtica.apoorvdarshan.com/sitemap.xml
