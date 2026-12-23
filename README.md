@@ -9,7 +9,7 @@ Built with **MediaPipe Hands** and **JavaScript**, it turns your webcam into an 
 
 ## 🔗 Live Preview
 
-🌐 [https://apoorvdarshan.github.io/drawtica/](https://apoorvdarshan.github.io/drawtica/)
+🌐 [https://drawtica.apoorvdarshan.com/](https://drawtica.apoorvdarshan.com/)
 
 ## 💻 Source Code
 
